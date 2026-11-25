@@ -114,6 +114,16 @@ const rawAlbums = [
         ]
     },
     {
+        "folder": "2025-08-23-Belenpuuur-Retiro-de-Madrid-23-de-agosto-de-2025",
+        "title": "Retiro de Madrid 23 de agosto de 2025",
+        "files": [
+            "_MG_4956.jpg",
+            "_MG_4959.jpg",
+            "_MG_4961.jpg",
+            "_MG_4970.jpg"
+        ]
+    },
+    {
         "folder": "2025-08-20-En-casita-20-de-agosto-de-2025",
         "title": "En casita 20 de agosto de 2025",
         "files": [
