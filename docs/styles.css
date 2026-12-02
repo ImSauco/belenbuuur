@@ -600,6 +600,33 @@ main {
     background: linear-gradient(180deg, rgb(237, 215, 215) 0%, rgb(248, 236, 229) 100%);
 }
 
+.index-gallery:has(+ .albumes) {
+    background:
+        radial-gradient(ellipse at 18% 0%, rgba(196, 103, 148, 0.30), transparent 67%),
+        radial-gradient(ellipse at 85% 24%, rgba(233, 165, 112, 0.27), transparent 64%),
+        linear-gradient(180deg, #f1e0e5, #f8ece5 95%);
+}
+
+.index-gallery + .albumes {
+    background: linear-gradient(180deg, #f8ece5, #fbf5ef 36%, #f8ece5);
+}
+
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: scroll()) {
+        .index-gallery:has(+ .albumes) {
+            background-size: 112% 115%, 110% 115%, 100% 100%;
+            animation: gallery-light-shift linear both;
+            animation-timeline: scroll(root block);
+            animation-range: 0px 600px;
+        }
+    }
+}
+
+@keyframes gallery-light-shift {
+    from { background-position: 0 0, 100% 0, 0 0; }
+    to { background-position: -22px -14px, calc(100% + 18px) -10px, 0 0; }
+}
+
 .index-gallery .index-container {
     max-width: 1200px;
     margin: 0 auto;
@@ -1018,6 +1045,8 @@ main {
 
 .album-card {
     position: relative;
+    display: flex;
+    align-items: flex-end;
     min-height: 180px;
     border: none;
     border-radius: 16px;
@@ -1052,7 +1081,7 @@ main {
 .album-card-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(160deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.55));
+    background: linear-gradient(to bottom, transparent 38%, rgba(0, 0, 0, 0.84) 100%);
 }
 
 .album-card-content {
@@ -1060,7 +1089,7 @@ main {
     z-index: 1;
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 4px;
 }
 
 .album-card-title {
@@ -1353,7 +1382,7 @@ main {
     margin-bottom: 12px;
 }
 
-.blog-post h2 {
+.blog-post :is(h2, h3) {
     font-size: 1.4rem;
     margin-bottom: 12px;
     color: rgb(44, 44, 44);
@@ -1886,7 +1915,7 @@ main {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background-color: #d4b896    ;
+    background-color: rgba(255, 182, 193, 0.95);
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
     backdrop-filter: blur(6px);
     border-bottom: 1px solid rgba(0, 0, 0, 0.08);
@@ -1898,10 +1927,6 @@ main {
 .post-navbar.nav-hidden {
     transform: translateY(-110%);
     box-shadow: none;
-}
-
-.post-navbar--pink {
-    background-color: rgba(255, 182, 193, 0.97);
 }
 
 .post-navbar-inner {
@@ -4316,7 +4341,7 @@ body.shop-product-open {
         padding: 20px;
     }
 
-    .blog-post h2 {
+    .blog-post :is(h2, h3) {
         font-size: 1.2rem;
     }
 
@@ -4443,7 +4468,7 @@ body.shop-product-open {
             padding: 24px;
         }
 
-        .blog-post h2 {
+        .blog-post :is(h2, h3) {
             font-size: 1.3rem;
         }
 
@@ -4519,7 +4544,7 @@ body.shop-product-open {
             padding: 28px;
         }
 
-        .blog-post h2 {
+        .blog-post :is(h2, h3) {
             font-size: 1.4rem;
         }
 
@@ -5005,10 +5030,6 @@ body.shop-product-open {
     outline-offset: 3px;
 }
 
-.album-card-overlay {
-    background: linear-gradient(160deg, rgba(0, 0, 0, 0.04), rgba(0, 0, 0, 0.5));
-}
-
 /* Los bloques comerciales ocupan menos espacio y dejan respirar a las imágenes. */
 .session-brand .collab-card {
     padding: 24px;
@@ -5429,6 +5450,12 @@ body.shop-product-open {
     margin: 64px auto 0;
 }
 
+@media (min-width: 1280px) {
+    .index-gallery + .albumes {
+        padding-top: 40px;
+    }
+}
+
 .blog-history-header {
     margin-bottom: 28px;
     text-align: center;
@@ -5438,6 +5465,32 @@ body.shop-product-open {
     margin-top: 6px;
     color: rgb(44, 44, 44);
     font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.blog-category {
+    border: 1px solid #e8dbe2;
+    border-radius: 12px;
+}
+
+.blog-category + .blog-category {
+    margin-top: 12px;
+}
+
+.blog-category summary {
+    padding: 16px 20px;
+    color: #803052;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.blog-category summary span {
+    margin-inline-start: 8px;
+    font-size: 0.9rem;
+    font-weight: normal;
+}
+
+.blog-category .blog-history-grid {
+    padding: 0 20px 20px;
 }
 
 .blog-history-grid {

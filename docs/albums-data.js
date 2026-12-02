@@ -13,6 +13,120 @@
 // Este archivo es compartido entre galeria.html e index.html
 const rawAlbums = [
     {
+        "folder": "2025-10-19-Belenbruuum-Ironman-70.3-Porec-19-de-octubre-de-2025",
+        "title": "Ironman 70.3 Porec 19 de octubre de 2025",
+        "files": [
+            "IMG_0022.jpg",
+            "IMG_0054.jpg",
+            "IMG_0060.jpg",
+            "IMG_9451.jpg",
+            "IMG_9461.jpg",
+            "IMG_9596.jpg",
+            "IMG_9638.jpg",
+            "IMG_9660.jpg",
+            "IMG_9672.jpg",
+            "IMG_9679-2.jpg",
+            "IMG_9695.jpg",
+            "IMG_9800.jpg",
+            "IMG_9822.jpg",
+            "IMG_9880.jpg",
+            "IMG_9933.jpg",
+            "IMG_9980.jpg",
+            "IMG_9994.jpg",
+            "IMG_9999.jpg"
+        ]
+    },
+    {
+        "folder": "2025-10-18-Belenpuuur-Porec-18-de-octubre-de-2025",
+        "title": "Porec 18 de octubre de 2025",
+        "files": [
+            "IMG_9292.jpg",
+            "IMG_9305.jpg",
+            "IMG_9323.jpg",
+            "IMG_9324.jpg",
+            "IMG_9365.jpg",
+            "IMG_9393.jpg",
+            "IMG_9396.jpg"
+        ]
+    },
+    {
+        "folder": "2025-10-17-Arquibuuur-Venecia-17-de-octurbe-de-2025",
+        "title": "Venecia 17 de octubre de 2025",
+        "files": [
+            "IMG_0081.jpg",
+            "IMG_0121.jpg",
+            "IMG_0130.jpg",
+            "IMG_9171.jpg",
+            "IMG_9187.jpg",
+            "IMG_9203.jpg",
+            "IMG_9249.jpg",
+            "IMG_9257.jpg",
+            "IMG_9259.jpg",
+            "IMG_9267.jpg",
+            "IMG_9269.jpg",
+            "IMG_9271.jpg",
+            "IMG_9282.jpg"
+        ]
+    },
+    {
+        "folder": "2025-10-12-Belenpuuur-Medusa-y-Torita-12-de-octubre-de-2025",
+        "title": "Medusa y Torita 12 de octubre de 2025",
+        "files": [
+            "_MG_5047.jpg",
+            "_MG_5051.jpg",
+            "_MG_5054.jpg",
+            "_MG_5057.jpg",
+            "_MG_5058-2.jpg"
+        ]
+    },
+    {
+        "folder": "2025-10-05-Belenbruuum-Carrera-Down-Madrid-5-de-octubre-de-2025",
+        "title": "Carrera Down Madrid 5 de octubre de 2025",
+        "files": [
+            "IMG_8983.jpg",
+            "IMG_9049.jpg",
+            "IMG_9053.jpg",
+            "IMG_9064.jpg",
+            "IMG_9083.jpg",
+            "IMG_9105.jpg",
+            "IMG_9111.jpg",
+            "IMG_9152.jpg"
+        ]
+    },
+    {
+        "folder": "2025-09-27-Arquibuuur-OpenHouse-Madrid,-ARQbórea-27-de-septiembre-de-2025",
+        "title": "OpenHouse Madrid, ARQbórea 27 de septiembre de 2025",
+        "files": [
+            "_MG_5019.jpg",
+            "_MG_5022.jpg",
+            "_MG_5024.jpg",
+            "_MG_5030.jpg",
+            "_MG_5033.jpg"
+        ]
+    },
+    {
+        "folder": "2025-09-26-Arquibuuur-OpenHouse-Madrid,-SkyLight-26-de-septiembre-de-2025",
+        "title": "OpenHouse Madrid, SkyLight 26 de septiembre de 2025",
+        "files": [
+            "_MG_4997.jpg",
+            "_MG_4999.jpg",
+            "_MG_5002.jpg",
+            "_MG_5005.jpg",
+            "_MG_5006.jpg",
+            "_MG_5017.jpg"
+        ]
+    },
+    {
+        "folder": "2025-09-25-Arquibuuur-OpenHouse-Madrid,-Casa-de-la-Luz-25-de-septiembre-de-2025",
+        "title": "OpenHouse Madrid, Casa de la Luz 25 de septiembre de 2025",
+        "files": [
+            "_MG_4990.jpg",
+            "_MG_4991.jpg",
+            "_MG_4993.jpg",
+            "_MG_4994.jpg"
+        ]
+    },
+    {
         "folder": "2025-09-15-Belenpuuur-Palomica-simpática-15-de-septiembre-de-2025",
         "title": "Palomica simpática 15 de septiembre de 2025",
         "files": [
