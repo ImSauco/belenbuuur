@@ -2125,6 +2125,7 @@ main {
 
 .post-content figure img {
     width: 100%;
+    height: auto;
     border-radius: 8px;
 }
 
@@ -2134,7 +2135,6 @@ main {
 
 .post-content figure img.post-image-medium {
     width: min(100%, 480px);
-    height: auto;
 }
 
 .post-content figcaption {
