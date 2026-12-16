@@ -43,7 +43,7 @@ Línea 121: Scripts
     <meta name="twitter:title" content="Galería - Fotografía Belenbuuur">
     <meta name="twitter:description" content="Galería fotográfica de Belenbuuur: álbumes de animales, arquitectura, motor, celebraciones, viajes y festivales.">
     <meta name="twitter:image" content="https://fotografiabelenbuuur.com/media/logos/socialpre.jpg">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
     <script>
@@ -69,19 +69,24 @@ Línea 121: Scripts
         <section class="index-gallery" id="index-gallery">
             <div class="index-container">
                 <a href="/belenpuuur/"><div class="index-card">
-                    <img src="media/logos/Belenpuuur.webp" alt="Belenpuuur" class="index-gallery-card-img" onerror="this.onerror=null;this.src='media/logos/Belenpuuur.png'">
+                    <img src="media/logos/Belenpuuur.webp" alt="" class="index-gallery-card-img" onerror="this.onerror=null;this.src='media/logos/Belenpuuur.png'">
+                    <span>Belenpuuur</span>
                 </div></a>
                 <a href="/arquibuuur/"><div class="index-card">
-                    <img src="media/logos/Arquibuuur.webp" alt="Arquibuuur" class="index-gallery-card-img" onerror="this.onerror=null;this.src='media/logos/Arquibuuur.png'">
+                    <img src="media/logos/Arquibuuur.webp" alt="" class="index-gallery-card-img" onerror="this.onerror=null;this.src='media/logos/Arquibuuur.png'">
+                    <span>Arquibuuur</span>
                 </div></a>
                 <a href="/belenbruuum/"><div class="index-card">
-                    <img src="media/logos/Belenbruuum.webp" alt="Belenbruuum" class="index-gallery-card-img" onerror="this.onerror=null;this.src='media/logos/Belenbruuum.png'">
+                    <img src="media/logos/Belenbruuum.webp" alt="" class="index-gallery-card-img" onerror="this.onerror=null;this.src='media/logos/Belenbruuum.png'">
+                    <span>Belenbruuum</span>
                 </div></a>
                 <a href="/chinchinbuuur/"><div class="index-card">
-                    <img src="media/logos/Chinchinbuuur.webp" alt="Chinchinbuuur" class="index-gallery-card-img" onerror="this.onerror=null;this.src='media/logos/Chinchinbuuur.png'">
+                    <img src="media/logos/Chinchinbuuur.webp" alt="" class="index-gallery-card-img" onerror="this.onerror=null;this.src='media/logos/Chinchinbuuur.png'">
+                    <span>Chinchínbuuur</span>
                 </div></a>
                 <a href="/festibuuur/"><div class="index-card">
-                    <img src="media/logos/Festibuuur_Perfil.webp" alt="Festibuuur" class="index-gallery-card-img" onerror="this.onerror=null;this.src='media/logos/Festibuuur_Perfil.jpg'">
+                    <img src="media/logos/Festibuuur_Perfil.webp" alt="" class="index-gallery-card-img" onerror="this.onerror=null;this.src='media/logos/Festibuuur_Perfil.jpg'">
+                    <span>Festibuuur</span>
                 </div></a>
             </div>
         </section>
@@ -119,8 +124,8 @@ Línea 121: Scripts
     </div>
 
     <!-- Scripts -->
-    <script src="albums-data.js"></script>
-    <script src="script.js"></script>
+    <script src="assets/data/albums-data.js"></script>
+    <script src="assets/js/script.js"></script>
     <script>
         // Filtra álbumes vacíos
         const albums = rawAlbums.filter((album) => Array.isArray(album.files) && album.files.length > 0);
@@ -244,9 +249,9 @@ Línea 121: Scripts
                 const card = document.createElement("button");
                 card.type = "button";
                 card.className = "album-card";
-                card.style.setProperty("--album-cover", `url("${coverSrc}")`);
-                card.style.setProperty("--album-cover-mobile", `url("${coverMobileSrc}")`);
-                card.style.setProperty("--album-cover-fallback", `url("${coverFallbackSrc}")`);
+                card.style.setProperty("--album-cover", `url("${new URL(coverSrc, document.baseURI).href}")`);
+                card.style.setProperty("--album-cover-mobile", `url("${new URL(coverMobileSrc, document.baseURI).href}")`);
+                card.style.setProperty("--album-cover-fallback", `url("${new URL(coverFallbackSrc, document.baseURI).href}")`);
                 card.dataset.index = index.toString();
 
                 const titleParts = album.title.match(/^(.+?)\s+(\d{1,2}\s+(?:de\s+)?\w+\s+(?:a|y)?\s*\d*\s*(?:de\s+)?\w*\s*(?:de\s+)?\d{4})$/)

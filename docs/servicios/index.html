@@ -44,7 +44,7 @@ Línea 338: Scripts
     <meta name="twitter:title" content="Servicios - Fotografía Belenbuuur">
     <meta name="twitter:description" content="Propuestas de colaboraciones, sesiones y encargos personalizados de Fotografía Belenbuuur.">
     <meta name="twitter:image" content="https://fotografiabelenbuuur.com/media/logos/socialpre.jpg">
-    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../assets/css/styles.css">
 </head>
 <body class="post-page collabs-page">
     <header class="post-navbar post-navbar--pink">
@@ -61,18 +61,14 @@ Línea 338: Scripts
     </header>
 
     <main>
-        <section class="collabs-hero">
-            <div class="container collabs-hero-inner">
-                <p class="collabs-kicker">Colaboraciones a medida</p>
-                <h1>Encargos que se adaptan a tu idea</h1>
-                <p>Si tienes un local, evento, proyecto o rincón especial, podemos darle forma juntos. Aquí tienes algunas maneras de colaborar conmigo, siempre con un enfoque flexible y pensado para lo que necesites.</p>
-            </div>
-        </section>
-
         <section class="collabs-menu" aria-labelledby="collabs-menu-title">
             <div class="container collabs-menu-inner">
-                <nav class="collabs-menu-nav" aria-label="Menú interno de colaboraciones">
-                    <p id="collabs-menu-title" class="collabs-menu-kicker">Servicios</p>
+                <header class="collabs-hero-inner">
+                    <h1 id="collabs-menu-title" class="text-accent">Servicios</h1>
+                    <h2>Encargos que se adaptan a tu idea</h2>
+                    <p>Si tienes un local, evento, proyecto o rincón especial, podemos darle forma juntos. Aquí tienes algunas maneras de colaborar conmigo, siempre con un enfoque flexible y pensado para lo que necesites.</p>
+                </header>
+                <nav class="collabs-menu-nav" aria-label="Servicios">
                     <ul>
                         <li><a href="#sesiones" data-menu-image="../media/previews-mobile/img/2023-04-09-Festibuuur-Domingo-de-Resurrección,-Valencia-9-de-abril-de-2023/IMG_3709.webp" data-menu-fallback="../media/previews/img/2023-04-09-Festibuuur-Domingo-de-Resurrección,-Valencia-9-de-abril-de-2023/IMG_3709.webp" data-menu-alt="Sesión exterior de retrato">Sesiones</a></li>
                         <li><a href="#shop" data-menu-image="../media/img/tienda/foto-tienda.webp" data-menu-fallback="../media/img/tienda/foto-tienda.jpg" data-menu-alt="Stand de mercadillo con productos fotográficos Belenbuuur">Tienda</a></li>
@@ -90,7 +86,7 @@ Línea 338: Scripts
             <div class="container">
                 <div class="collabs-section-head">
                     <p class="collabs-kicker" id="sesiones">Sesiones</p>
-                    <h2 id="collabs-title" class="collabs-section-title">Formatos para contar tu historia</h2>
+                    <h2 id="collabs-title" class="collabs-section-title">Formatos para contar tu <span class="text-accent">historia</span></h2>
                     <p class="collabs-cta-reassurance">Cuéntame tu idea sin compromiso. Te responderé con opciones y disponibilidad.</p>
                 </div>
                 <div class="session-brands">
@@ -104,15 +100,30 @@ Línea 338: Scripts
                         <h3 class="session-brand-title" id="sessions-chinchinbuuur">Chinchínbuuur</h3>
                         <div class="collabs-grid">
                             <article class="collab-card" id="comuniones-bautizos">
-                                <h4 class="collab-eyebrow">Comuniones y bautizos</h4>
+                                <h4 class="collab-eyebrow">Comuniones</h4>
                                 <p>El día de nuestra comunión es algo que recordamos para siempre, pero ¿quién no ha pensado en ese día con lagunas al hacerse mayor? Puede que tener un responsable en este viaje ayude a aclarar nuestra memoria. La comunión de tu peque, o bautizo, podrá tener un formato adaptado a tus necesidades al estilo Chinchínbuuur.</p>
-                                <p class="collab-price">Desde 150€</p>
+                                <details class="session-rates">
+                                    <summary>Ver tarifas</summary>
+                                    <div><span>Ceremonia (1 h)</span><strong>250 €</strong></div>
+                                    <div><span>Ceremonia + fotos de familia (2 h)</span><strong>460 €</strong></div>
+                                    <div><span>Ceremonia + cóctel + banquete (3 h)</span><strong>660 €</strong></div>
+                                    <div><span>Preparación + ceremonia + cóctel + banquete (4 h)</span><strong>800 €</strong></div>
+                                </details>
+                                <p class="collab-price">Desde 250€</p>
                                 <a href="/contacto/" class="collab-action">Escríbeme</a>
                             </article>
                             <article class="collab-card" id="bodas">
                                 <h4 class="collab-eyebrow">Bodas</h4>
                                 <p>Decir sí quiero nos pone a todos un poco por los aires. Tu boda, ya sea civil, religiosa, únicamente en el juzgado con una pequeña comida, a lo grande invitando hasta al panadero del pueblo… Merece un bonito recuerdo. ¿Qué tal si revisamos tus necesidades y creamos algo bonito al estilo Chinchínbuuur?</p>
-                                <p class="collab-price">Desde 150€</p>
+                                <details class="session-rates">
+                                    <summary>Ver tarifas</summary>
+                                    <div><span>Ceremonia (1 h)</span><strong>300 €</strong></div>
+                                    <div><span>Ceremonia + fotos de pareja y familia (2 h)</span><strong>550 €</strong></div>
+                                    <div><span>Ceremonia + cóctel + banquete (3 h)</span><strong>720 €</strong></div>
+                                    <div><span>Preparación + ceremonia + cóctel + banquete (5 h)</span><strong>1000 €</strong></div>
+                                    <div><span>Evento completo (8 h)</span><strong>1500 €</strong></div>
+                                </details>
+                                <p class="collab-price">Desde 300€</p>
                                 <a href="/contacto/" class="collab-action">Escríbeme</a>
                             </article>
                             <article class="collab-card" id="otras-celebraciones">
@@ -153,7 +164,7 @@ Línea 338: Scripts
                         <div class="collabs-grid">
                             <article class="collab-card" id="carreras-empresa">
                                 <h4 class="collab-eyebrow">Carreras de empresa</h4>
-                                <p>¿Tu empresa participa asiduamente en carreras locales? ¿Sois los más <em>fit</em> del edificio? Creo que un nivel así debería tener un retrato a la altura. ¿Hablamos y creamos vuestro álbum al estilo Belenbruuum?</p>
+                                <p>¿Tu empresa participa asiduamente en carreras locales? ¿Sois los más fit del edificio? Creo que un nivel así debería tener un retrato a la altura. ¿Hablamos y creamos vuestro álbum al estilo Belenbruuum?</p>
                                 <p class="collab-price">Desde 100€</p>
                                 <a href="/contacto/" class="collab-action">Escríbeme</a>
                             </article>
@@ -190,7 +201,22 @@ Línea 338: Scripts
                             <article class="collab-card" id="fiestas-patronales">
                                 <h4 class="collab-eyebrow">Fiestas patronales</h4>
                                 <p>Hay personas que paran su calendario una vez al año para disfrutar de las fiestas de su pueblo. Tanto si tienes una peña como si eres el mismísimo ayuntamiento, tenemos una sesión para ti. No pierdas ni un momento de la fiesta: soltad el móvil y dejad que capte toda vuestra diversión. La liamos al estilo Festibuuur más campechano.</p>
-                                <p class="collab-price">Desde 80€</p>
+                                <details class="session-rates">
+                                    <summary>Ver tarifas</summary>
+                                    <h5>Para peñas</h5>
+                                    <div><span>Foto oficial para peñas</span><strong>8 € por persona</strong></div>
+                                    <div><span>Seguimiento para peñas “Mini” (1 h)</span><strong>120 €</strong></div>
+                                    <div><span>Seguimiento para peñas “Estándar” (3 h)</span><strong>300 €</strong></div>
+                                    <div><span>Seguimiento para peñas “Afiliado” (5 h en 2 jornadas)</span><strong>500 €</strong></div>
+                                    <h5>Para ayuntamientos y asociaciones</h5>
+                                    <div><span>Comilona al toque “Mini” (1 h)</span><strong>110 €</strong></div>
+                                    <div><span>Comilona al toque “Estándar” (3 h)</span><strong>180 €</strong></div>
+                                    <div><span>Comilona al toque “Afiliado” (6 h en 2 jornadas)</span><strong>540 €</strong></div>
+                                    <div><span>Fiesta de gala “Mini” (1 h)</span><strong>150 €</strong></div>
+                                    <div><span>Fiesta de gala “Estándar” (3 h)</span><strong>360 €</strong></div>
+                                    <div><span>Fiesta de gala “Afiliado” (6 h en 2 jornadas)</span><strong>660 €</strong></div>
+                                </details>
+                                <p class="collab-price">Desde 8€ por persona</p>
                                 <a href="/contacto/" class="collab-action">Escríbeme</a>
                             </article>
                             <article class="collab-card" id="festivales">
@@ -202,6 +228,13 @@ Línea 338: Scripts
                             <article class="collab-card" id="falleros">
                                 <h4 class="collab-eyebrow">Falleros/as</h4>
                                 <p>La semana de fallas es una locura, ¿y si disfrutamos de los trajes en una sesión más tranquila para poder posar y lucirlos? Tu sesión de fallero/a en exteriores, al estilo Festibuuur más elegante.</p>
+                                <details class="session-rates">
+                                    <summary>Ver tarifas</summary>
+                                    <div><span>Sesión premium “L’ofrena” (2 h con álbum)</span><strong>560 €</strong></div>
+                                    <div><span>Sesión premium “Mascletá” (1 h 30 min con álbum)</span><strong>480 €</strong></div>
+                                    <div><span>Sesión estándar “Ninot” (1 h)</span><strong>260 €</strong></div>
+                                    <div><span>Sesión estándar “Masclet” (30 min)</span><strong>150 €</strong></div>
+                                </details>
                                 <p class="collab-price">Desde 150€</p>
                                 <a href="/contacto/" class="collab-action">Escríbeme</a>
                             </article>
@@ -327,7 +360,7 @@ Línea 338: Scripts
             <div class="container">
                 <div class="shop-head">
                     <p class="collabs-kicker">Tienda</p>
-                    <h2 id="shop-title">Piezas fotográficas para llevarte a casa</h2>
+                    <h2 id="shop-title">Piezas <span class="text-accent">fotográficas</span> para llevarte a casa</h2>
                     <p>Una selección provisional de formatos pensados para regalar, decorar o guardar cerca. Más adelante esta sección tendrá los artículos definitivos, disponibilidad y condiciones de compra.</p>
                 </div>
 
@@ -443,7 +476,7 @@ Línea 338: Scripts
             <div class="container exhibition-inner">
                 <div class="exhibition-copy">
                     <p class="collabs-kicker">Exposiciones temporales</p>
-                    <h2 id="exhibition-title">Fotografías para espacios con historia</h2>
+                    <h2 id="exhibition-title">Fotografías para espacios con <span class="text-accent">historia</span></h2>
                     <p>¿Tienes un espacio y una historia que contar? Me encantaría formar parte de ello. Podemos dar forma a una exposición temporal a medida para tu local, evento o rincón especial, cuidando la selección de imágenes, el tono y la manera en que conviven con el lugar.</p>
                     <a href="/contacto/" class="collab-action">Escríbeme</a>
                 </div>
@@ -459,7 +492,7 @@ Línea 338: Scripts
                     <div class="availability-head">
                         <div>
                             <p class="collabs-kicker">Agenda actualizada</p>
-                            <h2 id="availability-title">Calendario mensual de disponibilidad</h2>
+                            <h2 id="availability-title">Calendario mensual de <span class="text-accent">disponibilidad</span></h2>
                             <p class="availability-intro">Consulta la disponibilidad aproximada del mes y elige la fecha que mejor te encaje. Para reservar, escríbeme y confirmamos los detalles.</p>
                         </div>
                         <div class="availability-controls" aria-label="Cambiar mes del calendario">
@@ -482,10 +515,6 @@ Línea 338: Scripts
         </section>
     </main>
 
-    <div class="contact-back-wrap">
-        <a href="/contacto/" class="footer-back">Ir a contacto</a>
-    </div>
-
     <footer class="site-footer">
         <div class="container footer-content">
             <p>© 2026 Belenbuuur. Todos los derechos reservados.</p>
@@ -497,40 +526,8 @@ Línea 338: Scripts
         </div>
     </footer>
 
-    <script src="../script.js"></script>
-    <script>
-        (function () {
-            document.querySelectorAll('.collabs-menu').forEach((menu) => {
-                const image = menu.querySelector('.collabs-menu-media img');
-                const links = menu.querySelectorAll('.collabs-menu-nav a[data-menu-image]');
-
-                if (!image || links.length === 0) {
-                    return;
-                }
-
-                const setMenuImage = (link) => {
-                    image.dataset.activeFallback = link.dataset.menuFallback || image.dataset.defaultFallback || '';
-                    image.src = link.dataset.menuImage;
-                    image.alt = link.dataset.menuAlt || image.dataset.defaultAlt || '';
-                };
-
-                const resetMenuImage = () => {
-                    image.dataset.activeFallback = image.dataset.defaultFallback || '';
-                    image.src = image.dataset.defaultSrc;
-                    image.alt = image.dataset.defaultAlt || '';
-                };
-
-                links.forEach((link) => {
-                    link.addEventListener('mouseenter', () => setMenuImage(link));
-                    link.addEventListener('focus', () => setMenuImage(link));
-                });
-
-                menu.addEventListener('mouseleave', resetMenuImage);
-            });
-        }());
-
-    </script>
-
+    <script src="../assets/js/services-menu.js"></script>
+    <script src="../assets/js/script.js"></script>
     <script>
         (function () {
             const opinions = Array.from(document.querySelectorAll('.service-opinion'));
@@ -566,7 +563,8 @@ Línea 338: Scripts
                 return;
             }
 
-            const MONTHS_AVAILABLE = 12;
+            // Mes actual y los doce meses siguientes.
+            const MONTHS_AVAILABLE = 13;
             const weekDays = ['Lun', 'Mar', 'Mie', 'Jue', 'Vie', 'Sab', 'Dom'];
             const monthFormatter = new Intl.DateTimeFormat('es-ES', { month: 'long', year: 'numeric' });
             const today = new Date();
@@ -636,13 +634,21 @@ Línea 338: Scripts
                 '2026-12-08': 'is-available',
                 '2026-12-12': 'is-unavailable',
                 '2026-12-13': 'is-limited',
+                '2026-12-19': 'is-unavailable',
+                '2026-12-20': 'is-limited',
                 '2026-12-24': 'is-unavailable',
                 '2026-12-25': 'is-unavailable',
+                '2026-12-26': 'is-limited',
+                '2026-12-27': 'is-limited',
                 '2026-12-31': 'is-unavailable',
                 '2027-01-01': 'is-unavailable',
+                '2027-01-02': 'is-limited',
+                '2027-01-03': 'is-limited',
                 '2027-01-06': 'is-unavailable',
                 '2027-01-09': 'is-unavailable',
                 '2027-01-10': 'is-unavailable',
+                '2027-01-30': 'is-unavailable',
+                '2027-01-31': 'is-limited',
                 '2027-02-13': 'is-limited',
                 '2027-02-14': 'is-unavailable',
                 '2027-02-19': 'is-unavailable',

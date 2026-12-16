@@ -44,9 +44,9 @@ Línea 190: Scripts
     <meta name="twitter:title" content="Fotografía Belenbuuur">
     <meta name="twitter:description" content="Fotografía Belenbuuur — Portfolio: fotográfico de Paula con reportajes de animales, arquitectura, motor, celebraciones, festivales y mucho más.">
     <meta name="twitter:image" content="https://fotografiabelenbuuur.com/media/logos/socialpre.jpg">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-<body>
+<body class="home-page">
     <script>
         if (window.location.pathname.toLowerCase().endsWith("/index.html")) {
             window.location.replace("./" + window.location.search + window.location.hash);
@@ -75,7 +75,7 @@ Línea 190: Scripts
     </section>
 
     <!-- Section 1 -->
-    <section class="index index--mosaic" id="index">
+    <section class="index index--mosaic home-section" id="index">
         <div class="index-photo-mosaic" aria-hidden="true">
             <img src="media/previews/img/2024-07-28-Paseo-por-la-playa-de-Valencia-28-de-julio-de-2024/IMG_3647.webp" alt="">
             <img src="media/previews/img/2024-07-21-Belenpuuur-Zoe-y-Peluso-21-de-julio-de-2024/IMG_3635.webp" alt="">
@@ -86,6 +86,10 @@ Línea 190: Scripts
             <img src="media/previews/img/2021-07-04-Chinchinbuuur-Embarazo-Ángel-4-de-julio-de-2021/_MG_8327.webp" alt="">
             <img src="media/previews/img/2017-11-01-Arquibuuur-IX-Certamen-Fotográfico-Renfe-1-de-noviembre-de-2017/IMG_0019.webp" alt="">
         </div>
+        <header class="home-section-heading">
+            <h2>El universo <span>Belenbuuur</span></h2>
+            <p class="home-section-intro">Un día me encuentras a pie de pista y otro, a ras de suelo intentando que un gato me mire. ¿Por dónde empezamos?</p>
+        </header>
         <div class="index-container">
             <a href="/galeria/"><div class="index-card">
                 <img src="media/logos/Belenbuuur_Perfil completo.webp" alt="Belenbuuur" class="index-card-img" onerror="this.onerror=null;this.src='media/logos/Belenbuuur_Perfil completo.jpg'">
@@ -133,10 +137,10 @@ Línea 190: Scripts
     </section>
 
     <!-- Quién soy -->
-    <section class="about-me" id="about-me">
+    <section class="about-me home-section" id="about-me">
         <div class="container">
             <header class="home-section-heading">
-                <h2>Me llamo Paula, no Belén</h2>
+                <h2>Me llamo <span>Paula</span>, no Belén</h2>
                 <p class="home-section-intro">La persona detrás de la cámara y de todos los universos Belenbuuur.</p>
             </header>
             <div class="about-me-content">
@@ -144,8 +148,10 @@ Línea 190: Scripts
                     <img src="media/logos/AboutMe.webp" alt="Paula, autora de Belenbuuur" onerror="this.onerror=null;this.src='media/logos/AboutMe.jpg'">
                 </figure>
                 <div class="about-me-text">
-                    <p>Sí, me llamo Paula. De pequeña fui una niña con una cámara a la que le gustaba guardar recuerdos; hoy sigo haciendo lo mismo, aunque con alguna cámara más.</p>
-                    <p>Fotografía Belenbuuur reúne todas las facetas que me mueven: animales, arquitectura, deporte, fiestas y celebraciones.</p>
+                    <p>Si al leer Belenbuuur has pensado que me llamo Belén, te entiendo. La culpa es mía y, a estas alturas, si me llamas Belén también me giro.</p>
+                    <p>De pequeña llevaba una cámara porque quería guardar recuerdos. Hoy sigo haciendo lo mismo, aunque con unas cuantas cámaras más. Vamos a dejar el número exacto en el aire, que acabamos de conocernos.</p>
+                    <p>Lo de especializarme nunca se me ha dado demasiado bien. Puedo salir de casa con una lista de edificios que quiero fotografiar y pararme en la primera esquina porque hay un gato en una ventana. Y si me propones fotografiar un deporte que todavía no conozco, ahí me tienes, intentando anticipar la jugada.</p>
+                    <p>Así fue creciendo Fotografía Belenbuuur. A cada afición le hice un hueco y le puse un nombre. Hasta las fiestas de pueblo y las celebraciones familiares tienen el suyo. ¿Cómo iba a dejarlas fuera con lo que me gusta a mí una fiesta?</p>
                     <a class="about-me-link" href="/blog/#quien-soy">Conóceme mejor</a>
                 </div>
             </div>
@@ -153,7 +159,7 @@ Línea 190: Scripts
     </section>
 
     <!-- Section 2 -->
-    <section class="news" id="news">
+    <section class="news home-section" id="news">
         <div class="container">
             <header class="home-section-heading">
                 <h2>Novedades</h2>
@@ -190,10 +196,10 @@ Línea 190: Scripts
     </section>
 
     <!-- Servicios destacados -->
-    <section class="home-services" aria-labelledby="home-services-title">
+    <section class="home-services home-section" aria-labelledby="home-services-title">
         <div class="home-services-inner">
             <div class="home-services-heading home-section-heading">
-                <h2 id="home-services-title">¿Qué historia quieres contar?</h2>
+                <h2 id="home-services-title">¿Qué <span>historia</span> quieres <span>contar</span>?</h2>
                 <p class="home-section-intro">Desde una sesión personal hasta un evento lleno de movimiento: elegimos el formato que mejor encaje con tu idea.</p>
             </div>
 
@@ -239,40 +245,10 @@ Línea 190: Scripts
     </footer>
 
     <!-- Scripts -->
-    <script src="albums-data.js"></script>
-    <script src="script.js"></script>
+    <script src="assets/data/albums-data.js"></script>
+    <script src="assets/js/script.js"></script>
     <script>
-        const rawPosts = [
-            {"title": "Mi Kodak PIXPRO AZ425", "date": "Diciembre de 2026", "excerpt": "Paula cuenta cómo la Kodak PIXPRO AZ425 le devolvió las ganas de fotografiar lo cotidiano y comparte nueve fotos sin retocar.", "image": "media/img/blogs/mi-kodak-pixpro-az425/medusa.webp", "url": "blog/mi-kodak-pixpro-az425/"},
-            {"title": "Tu sesión de boda", "date": "Diciembre de 2026", "excerpt": "Consejos de Chinchínbuuur para preparar tu reportaje de boda, organizar la sesión preboda y saber cuándo reservar.", "image": "media/img/blogs/tu-sesion-de-boda/ceremonia-iglesia.webp", "url": "blog/tu-sesion-de-boda/"},
-            {"title": "Tu sesión de comunión", "date": "Noviembre de 2026", "excerpt": "Consejos de Chinchínbuuur para preparar tu reportaje de comunión, elegir cuándo reservar y disfrutar de la sesión en familia.", "image": "media/img/blogs/tu-sesion-de-comunion/coctel.webp", "url": "blog/tu-sesion-de-comunion/"},
-            {"title": "Una política animal", "date": "Noviembre de 2026", "excerpt": "Una reflexión de Belenpuuur sobre las colonias felinas, el bienestar animal y las propuestas que le gustaría ver en los programas electorales.", "image": "media/logos/Belenpuuur.webp", "url": "blog/una-politica-animal/"},
-            {"title": "Hospitales y casinos", "date": "Noviembre de 2026", "excerpt": "Una reflexión de Arquibuuur sobre los hospitales, el efecto casino y la arquitectura que cuida de pacientes y acompañantes.", "image": "media/logos/Arquibuuur.webp", "url": "blog/hospitales-y-casinos/"},
-            {"title": "Cuaderno de viaje: Córdoba", "date": "Octubre de 2026", "excerpt": "Un viaje tranquilo por Córdoba: la Mezquita-Catedral, el Alcázar, la Sinagoga y el conjunto y museo de Madinat Al-Zahra.", "image": "media/img/blogs/cordoba/mezquita-catedral-01.webp", "url": "blog/cuaderno-de-viaje-cordoba/"},
-            {"title": "Cuaderno de viaje: Cartagena", "date": "Septiembre de 2026", "excerpt": "Tres días entre amigos para descubrir Cartagena: el Teatro Romano, el Foro, la arquitectura de la ciudad y una despedida en Cabo de Palos.", "image": "media/img/blogs/cartagena/teatro-romano-03.webp", "url": "blog/cuaderno-de-viaje-cartagena/"},
-            {"title": "Cuaderno de viaje: Huesca", "date": "Septiembre de 2026", "excerpt": "Cuatro días en familia, incluido el de cuatro patas, entre la naturaleza, los animales y la arquitectura de Huesca, Ordesa, Canfranc y Jaca.", "image": "media/img/blogs/huesca/anento-01.webp", "url": "blog/cuaderno-de-viaje-huesca/"},
-            {
-                title: "La pérdida de la policromía en la indumentaria fallera",
-                date: "Septiembre de 2026",
-                excerpt: "Una reflexión de Festibuuur sobre la pérdida de color en los trajes de fallera, las modas y la influencia de las redes sociales.",
-                image: "media/img/blogs/policromia-vestido-azul.png",
-                url: "blog/la-perdida-de-la-policromia-en-la-indumentaria-fallera/"
-            },
-            {
-                title: "¿La arquitectura tiene tics?",
-                date: "Septiembre de 2026",
-                excerpt: "Una reflexión de Arquibuuur sobre los gestos repetitivos, los patrones rígidos y las tendencias que amenazan la identidad de nuestras ciudades.",
-                image: "media/img/blogs/arquitectura-tics-barrio.png",
-                url: "blog/la-arquitectura-tiene-tics/index.html"
-            },
-            {
-                title: "Geometría de la Ciudad frente al Mar IV: Poreč",
-                date: "Abril de 2026",
-                excerpt: "Cinco años más tarde, retomamos la colección viajando fuera de España. Análisis de la relación de Poreč con el mar.",
-                image: "media/img/blogs/porec.jpg",
-                url: "blog/geometria-ciudad-mar-iv-porec/"
-            }
-        ];
+        const rawPosts = [{"title": "PANTONE® 14-4812 Aqua Splash y la galería Belenbuuur", "date": "Diciembre de 2026", "excerpt": "¿Cuánto aguamarina hay en mi galería? De las Fallas al Jarama, repaso mis fotos en busca del color de 2027.", "image": "media/img/blogs/pantone-14-4812-aqua-splash/cartagena.jpeg", "url": "blog/pantone-14-4812-aqua-splash/", "alt": "Mural de cielo y nubes en una medianera de Cartagena"}];
     </script>
 </body>
 </html>

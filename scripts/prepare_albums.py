@@ -11,7 +11,7 @@ from PIL import Image, ImageCms, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 MEDIA = ROOT / 'docs' / 'media'
-DATA = ROOT / 'docs' / 'albums-data.js'
+DATA = ROOT / 'docs' / 'assets' / 'data' / 'albums-data.js'
 VARIANTS = [('previews/img', 1600, 82), ('previews-mobile/img', 900, 80),
             ('thumbs/albums', 960, 80)]
 

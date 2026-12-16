@@ -160,9 +160,9 @@
             const card = document.createElement('button');
             card.type = 'button';
             card.className = 'album-card';
-            card.style.setProperty('--album-cover', `url("${coverSrc}")`);
-            card.style.setProperty('--album-cover-mobile', `url("${coverMobileSrc}")`);
-            card.style.setProperty('--album-cover-fallback', `url("${coverFallbackSrc}")`);
+            card.style.setProperty('--album-cover', `url("${new URL(coverSrc, document.baseURI).href}")`);
+            card.style.setProperty('--album-cover-mobile', `url("${new URL(coverMobileSrc, document.baseURI).href}")`);
+            card.style.setProperty('--album-cover-fallback', `url("${new URL(coverFallbackSrc, document.baseURI).href}")`);
             card.dataset.index = String(index);
 
             const titleParts = album.title.match(/^(.+?)\s+(\d{1,2}\s+(?:de\s+)?\w+\s+(?:a|y)?\s*\d*\s*(?:de\s+)?\w*\s*(?:de\s+)?\d{4})$/)

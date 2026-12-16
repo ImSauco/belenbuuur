@@ -22,18 +22,24 @@
 const navbar = document.querySelector('.navbar');
 const hero = document.querySelector('.hero');
 
-// La presentación del blog se puede desplegar en móvil.
+// La presentación solo se pliega en móvil.
 const authorToggle = document.querySelector('.blog-author-toggle');
 const authorDetails = document.getElementById('blog-author-details');
 if (authorToggle && authorDetails) {
-    const mobileAuthor = window.matchMedia('(max-width: 760px)');
+    const layout = authorDetails.closest('.blog-layout');
+    const actions = authorDetails.querySelector('.blog-author-actions');
     let authorExpanded = false;
     const updateAuthorDetails = () => {
-        const expanded = !mobileAuthor.matches || authorExpanded;
-        authorToggle.hidden = !mobileAuthor.matches;
-        authorDetails.classList.toggle('is-collapsed', !expanded);
-        const actions = authorDetails.querySelector('.blog-author-actions');
-        if (actions) actions.inert = !expanded;
+        const mobile = window.innerWidth < 768;
+        authorDetails.classList.toggle('is-collapsed', mobile && !authorExpanded);
+        if (actions) actions.inert = mobile && !authorExpanded;
+        authorToggle.hidden = !mobile;
+        if (!mobile) {
+            const top = layout.getBoundingClientRect().top + window.scrollY;
+            const space = Math.max(0, window.innerHeight - top - 20);
+            layout.style.setProperty('--blog-space', space + 'px');
+        }
+        const expanded = authorToggle.hidden || authorExpanded;
         authorToggle.setAttribute('aria-expanded', String(expanded));
         authorToggle.textContent = expanded ? 'Leer menos' : 'Leer más';
     };
@@ -41,7 +47,8 @@ if (authorToggle && authorDetails) {
         authorExpanded = !authorExpanded;
         updateAuthorDetails();
     });
-    mobileAuthor.addEventListener('change', updateAuthorDetails);
+    window.addEventListener('resize', updateAuthorDetails);
+    document.fonts.ready.then(updateAuthorDetails);
     updateAuthorDetails();
 }
 
@@ -210,7 +217,7 @@ const setupContextualCtas = () => {
             const sessions = document.getElementById('collabs-list');
             const footer = document.querySelector('.site-footer');
             if (!sessions) return;
-            const hasStarted = window.scrollY > Math.max(320, sessions.offsetTop - window.innerHeight * 0.45);
+            const hasStarted = !sessions.hidden && window.scrollY > Math.max(320, sessions.offsetTop - window.innerHeight * 0.45);
             const footerVisible = footer && footer.getBoundingClientRect().top < window.innerHeight;
             mobileCta.classList.toggle('is-visible', hasStarted && !footerVisible);
         };

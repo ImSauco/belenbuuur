@@ -1,0 +1,23 @@
+{
+  "files.exclude": {
+    "venv": true,
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "docs/arquibuuur.html": true,
+    "docs/aviso-legal.html": true,
+    "docs/belenbruuum.html": true,
+    "docs/belenpuuur.html": true,
+    "docs/blog.html": true,
+    "docs/chinchinbuuur.html": true,
+    "docs/colabs.html": true,
+    "docs/contacto.html": true,
+    "docs/festibuuur.html": true,
+    "docs/galeria.html": true,
+    "docs/politica-privacidad.html": true,
+    "docs/servicios.html": true,
+    "docs/blog/cuaderno-de-viaje-huesca.html": true,
+    "docs/blog/geometria-ciudad-mar-iv-porec.html": true,
+    "docs/blog/la-arquitectura-tiene-tics.html": true,
+    "docs/blog/la-perdida-de-la-policromia-en-la-indumentaria-fallera.html": true
+  }
+}
