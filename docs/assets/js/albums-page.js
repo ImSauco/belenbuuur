@@ -165,10 +165,7 @@
             card.style.setProperty('--album-cover-fallback', `url("${new URL(coverFallbackSrc, document.baseURI).href}")`);
             card.dataset.index = String(index);
 
-            const titleParts = album.title.match(/^(.+?)\s+(\d{1,2}\s+(?:de\s+)?\w+\s+(?:a|y)?\s*\d*\s*(?:de\s+)?\w*\s*(?:de\s+)?\d{4})$/)
-                || [null, album.title, ''];
-            const mainTitle = titleParts[1];
-            const dateStr = titleParts[2];
+            const { mainTitle, dateStr } = album;
 
             card.innerHTML = `
                 <span class="album-card-overlay"></span>
@@ -203,7 +200,11 @@
         if (event.key === 'ArrowLeft') stepPhoto(-1);
         if (event.key === 'ArrowRight') stepPhoto(1);
     });
+    // La barra del navegador móvil cambia la altura al desplazarse.
+    let albumViewportWidth = window.innerWidth;
     window.addEventListener('resize', () => {
+        if (window.innerWidth === albumViewportWidth) return;
+        albumViewportWidth = window.innerWidth;
         if (activeAlbumIndex !== -1) closeInlinePanel();
     });
 

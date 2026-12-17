@@ -1501,3 +1501,20 @@ const rawAlbums = [
         files: ["IMG_3341.JPG", "IMG_3436.JPG", "IMG_3471.JPG", "IMG_3499.JPG"]
     }
 ];
+
+// Las fechas del evento pueden diferir del prefijo de la carpeta.
+const albumMonths = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' ');
+for (const album of rawAlbums) {
+    const parts = album.title.trim().match(/^(.+?)\s+((?:\d{1,2}(?: de [a-z]+(?: de \d{4})?)? (?:a|y) )?\d{1,2} de [a-z]+ de \d{4})$/);
+    album.mainTitle = parts ? parts[1] : album.title.trim();
+    album.dateStr = parts ? parts[2] : '';
+    album.startDate = 0;
+    if (!parts) continue;
+
+    // El primer día puede compartir mes o año con el último.
+    const [first, last = first] = album.dateStr.split(/ (?:a|y) /);
+    const [, endMonth, endYear] = last.split(' de ');
+    const [day, month = endMonth, year = endYear] = first.split(' de ');
+    album.startDate = Date.UTC(Number(year), albumMonths.indexOf(month), Number(day));
+}
+rawAlbums.sort((a, b) => b.startDate - a.startDate);

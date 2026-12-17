@@ -45,6 +45,7 @@ Línea 190: Scripts
     <meta name="twitter:description" content="Fotografía Belenbuuur — Portfolio: fotográfico de Paula con reportajes de animales, arquitectura, motor, celebraciones, festivales y mucho más.">
     <meta name="twitter:image" content="https://fotografiabelenbuuur.com/media/logos/socialpre.jpg">
     <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/home.css">
 </head>
 <body class="home-page">
     <script>
@@ -59,9 +60,10 @@ Línea 190: Scripts
         <nav class="navbar">
             <div class="container">
                 <ul>
-                    <li><a href="/blog/">Blog</a></li>
+                    <li><a href="#hero">Inicio</a></li>
                     <li><a href="/galeria/">Galería</a></li>
                     <li><a href="/servicios/">Servicios</a></li>
+                    <li><a href="/blog/">Blog</a></li>
                     <li><a href="/contacto/">Contacto</a></li>
                 </ul>
             </div>
@@ -69,9 +71,19 @@ Línea 190: Scripts
         <picture>
             <source srcset="media/img/Belenbuuur-hero.avif" type="image/avif">
             <source srcset="media/img/Belenbuuur-hero.webp" type="image/webp">
-            <img src="media/img/Belenbuuur-hero.jpg" alt="Fondo Hero Belenbuuur" class="hero-bg">
+            <img src="media/img/Belenbuuur-hero.jpg" alt="" fetchpriority="high" class="hero-bg">
         </picture>
-        <img src="media/logos/Belenbuuur-whtpnk-sn-fondo.png" alt="Fotografía Belenbuuur" class="hero-logo">
+        <div class="hero-intro">
+            <div class="hero-wordmark">
+                <img src="media/logos/Belenbuuur-whtpnk-sn-fondo.png" alt="Fotografía Belenbuuur" class="hero-logo">
+            </div>
+            <h1>Fotografía de bodas, familias, mascotas y eventos</h1>
+            <p>Tú disfruta del día. Yo me encargo de las fotos.</p>
+            <div class="hero-actions">
+                <a class="home-services-action" href="/galeria/">Ver mi trabajo</a>
+                <a class="home-services-action" href="/servicios/#calendario">Consultar disponibilidad</a>
+            </div>
+        </div>
     </section>
 
     <!-- Section 1 -->
@@ -94,45 +106,128 @@ Línea 190: Scripts
             <a href="/galeria/"><div class="index-card">
                 <img src="media/logos/Belenbuuur_Perfil completo.webp" alt="Belenbuuur" class="index-card-img" onerror="this.onerror=null;this.src='media/logos/Belenbuuur_Perfil completo.jpg'">
                 <div class="index-card-content">
-                    <h1>Belenbuuur</h1>
-                    <p>Accede a la galería completa de la Belenbuuur de siempre. Desde fotografía del día a día a los eventos más exigentes..</p>
+                    <h3>Belenbuuur</h3>
+                    <span class="brand-subject">Fotografía y sesiones personales</span>
+                    <p>Accede a la galería completa de la Belenbuuur de siempre. Desde la fotografía del día a día a los eventos más exigentes.</p>
                 </div>
             </div></a>
             <a href="/belenpuuur/"><div class="index-card">
                 <img src="media/logos/Belenpuuur.webp" alt="Belenpuuur" class="index-card-img" onerror="this.onerror=null;this.src='media/logos/Belenpuuur.png'">
                 <div class="index-card-content">
-                    <h1>Belenpuuur</h1>
+                    <h3>Belenpuuur</h3>
+                    <span class="brand-subject">Mascotas</span>
                     <p>Belenbuuur pero con algo más de pelo, y bigotes generalmente. Si te gustan los animales, prepárate para morir de amor con los más adorables.</p>
                 </div>
             </div></a>
             <a href="/arquibuuur/"><div class="index-card">
                 <img src="media/logos/Arquibuuur.webp" alt="Arquibuuur" class="index-card-img" onerror="this.onerror=null;this.src='media/logos/Arquibuuur.png'">
                 <div class="index-card-content">
-                    <h1>Arquibuuur</h1>
+                    <h3>Arquibuuur</h3>
+                    <span class="brand-subject">Arquitectura</span>
                     <p>Belenbuuur pero con casco de obra. Suelo ser la compañera de viaje que lleva la lista de edificios a visitar, para algo me curré la carrera de arquitectura. </p>
                 </div>
             </div></a>
             <a href="/belenbruuum/"><div class="index-card">
                 <img src="media/logos/Belenbruuum.webp" alt="Belenbruuum" class="index-card-img" onerror="this.onerror=null;this.src='media/logos/Belenbruuum.png'">
                 <div class="index-card-content">
-                    <h1>Belenbruuum</h1>
+                    <h3>Belenbruuum</h3>
+                    <span class="brand-subject">Deportes y motor</span>
                     <p>Belenbuuur pero más rápida, más veloz, o más fuerte. No soy muy fan de la adrenalina, pero de hacerle fotos a los que la disfrutan, sí.</p>
                 </div>
             </div></a>
             <a href="/chinchinbuuur/"><div class="index-card">
                 <img src="media/logos/Chinchinbuuur.webp" alt="Chinchínbuuur" class="index-card-img" onerror="this.onerror=null;this.src='media/logos/Chinchinbuuur.png'">
                 <div class="index-card-content">
-                    <h1>Chinchínbuuur</h1>
+                    <h3>Chinchínbuuur</h3>
+                    <span class="brand-subject">Bodas y celebraciones</span>
                     <p>Belenbuuur de celebración, de esas con las que tiras la casa por la ventana. Bodas, bautizos, comuniones y todo lo que les rodea.</p>
                 </div>
             </div></a>
             <a href="/festibuuur/"><div class="index-card">
                 <img src="media/logos/Festibuuur_Perfil.webp" alt="Festibuuur" class="index-card-img" onerror="this.onerror=null;this.src='media/logos/Festibuuur_Perfil.jpg'">
                 <div class="index-card-content">
-                    <h1>Festibuuur</h1>
+                    <h3>Festibuuur</h3>
+                    <span class="brand-subject">Fiestas y festivales</span>
                     <p>Belenbuuur descubriendo trajes regionales y fiestas que no podemos perdernos en cada rincón. Dispuesta a dormir poco y cantar mucho siempre.</p>
                 </div>
             </div></a>
+        </div>
+    </section>
+
+    <!-- Servicios destacados -->
+    <section class="home-services home-section" aria-labelledby="home-services-title">
+        <div class="home-services-inner">
+            <div class="home-services-heading home-section-heading">
+                <h2 id="home-services-title">¿Qué <span>historia</span> quieres <span>contar</span>?</h2>
+                <p class="home-section-intro">Elige una sesión para ver los detalles y las tarifas.</p>
+            </div>
+
+            <div class="home-services-grid">
+                <a class="home-service-card" href="/servicios/#comuniones-bautizos">
+                    <img src="media/previews-mobile/img/2024-05-04-Chinchínbuuur-Comunión-Laura-4-de-mayo-de-2024/IMG_0594.webp" alt="Comunión de Laura" loading="lazy">
+                    <span class="home-service-card-overlay" aria-hidden="true"></span>
+                    <span class="home-service-card-content">
+                        <span class="home-service-card-label">Chinchínbuuur</span>
+                        <strong>Comuniones</strong>
+                        <span>Desde los preparativos hasta la celebración en familia.</span>
+                    </span>
+                </a>
+
+                <a class="home-service-card" href="/servicios/#mascotas">
+                    <img src="media/previews-mobile/img/2024-07-21-Belenpuuur-Zoe-y-Peluso-21-de-julio-de-2024/IMG_3635.webp" alt="Sesión con Zoe y Peluso" loading="lazy">
+                    <span class="home-service-card-overlay" aria-hidden="true"></span>
+                    <span class="home-service-card-content">
+                        <span class="home-service-card-label">Belenpuuur</span>
+                        <strong>Mascotas</strong>
+                        <span>Un paseo, un rato de juego y fotos a su ritmo.</span>
+                    </span>
+                </a>
+
+                <a class="home-service-card" href="/servicios/#bodas">
+                    <img src="media/previews-mobile/img/2025-07-05-Chinchinbuuur-Boda-Zahara-y-Nacho-5-de-julio-de-2025/IMG_4531.webp" alt="Boda de Zahara y Nacho" loading="lazy">
+                    <span class="home-service-card-overlay" aria-hidden="true"></span>
+                    <span class="home-service-card-content">
+                        <span class="home-service-card-label">Chinchínbuuur</span>
+                        <strong>Bodas</strong>
+                        <span>Los nervios, el sí y la primera canción.</span>
+                    </span>
+                </a>
+
+                <a class="home-service-card" href="/servicios/#eventos-deportivos">
+                    <img src="media/previews-mobile/img/2025-10-05-Belenbruuum-Carrera-Down-Madrid-5-de-octubre-de-2025/IMG_8983.webp" alt="Carrera Down Madrid" loading="lazy">
+                    <span class="home-service-card-overlay" aria-hidden="true"></span>
+                    <span class="home-service-card-content">
+                        <span class="home-service-card-label">Belenbruuum</span>
+                        <strong>Deporte</strong>
+                        <span>De la salida al abrazo en la meta.</span>
+                    </span>
+                </a>
+
+                <a class="home-service-card" href="/servicios/#exterior">
+                    <img src="media/previews-mobile/img/2024-07-28-Paseo-por-la-playa-de-Valencia-28-de-julio-de-2024/IMG_3647.webp" alt="Paseo por la playa de Valencia" loading="lazy">
+                    <span class="home-service-card-overlay" aria-hidden="true"></span>
+                    <span class="home-service-card-content">
+                        <span class="home-service-card-label">Belenbuuur</span>
+                        <strong>Exterior</strong>
+                        <span>Retratos con luz natural en tu rincón favorito.</span>
+                    </span>
+                </a>
+
+                <a class="home-service-card" href="/servicios/#festivales">
+                    <img src="media/previews-mobile/img/2025-05-10-Festibuuur-Festival-Pulp-Fest-10-de-mayo-de-2025/IMG_1083.webp" alt="Pulp Fest" loading="lazy">
+                    <span class="home-service-card-overlay" aria-hidden="true"></span>
+                    <span class="home-service-card-content">
+                        <span class="home-service-card-label">Festibuuur</span>
+                        <strong>Festivales</strong>
+                        <span>Lo que pasa en el escenario y entre el público.</span>
+                    </span>
+                </a>
+            </div>
+
+            <div class="home-services-actions">
+                <a class="home-services-action home-services-action--primary" href="/servicios/">Ver todos los servicios</a>
+                <a class="home-services-action home-services-action--secondary" href="/contacto/">Escríbeme</a>
+            </div>
         </div>
     </section>
 
@@ -158,7 +253,62 @@ Línea 190: Scripts
         </div>
     </section>
 
-    <!-- Section 2 -->
+    <section class="home-reviews" aria-labelledby="home-reviews-title">
+        <h2 id="home-reviews-title">Opiniones de quienes ya han pasado por mi cámara</h2>
+        <div class="review-groups">
+            <div class="home-reviews-grid">
+                <figure>
+                    <blockquote>Es como si te conociera de siempre, tienes un ojo increíble para los momentos espontáneos. Sabes sacar la mejor versión sin que nos demos cuenta y eso se nota en las fotos. El resultado son imágenes preciosas, naturales y llenas de vida. Gracias por hacerlo tan fácil, Paula.</blockquote>
+                    <figcaption><strong>Zahara y Nacho</strong>Sesión Boda · Julio 2025</figcaption>
+                </figure>
+                <figure>
+                    <blockquote>Acabo de ver las fotos y me han encantado. Un placer como siempre tenerte como fotógrafa.</blockquote>
+                    <figcaption><strong>Amanda y Marc</strong>Sesión Embarazo · Septiembre 2025</figcaption>
+                </figure>
+                <figure>
+                    <blockquote>¡Madre mía qué bonitas son, Paula! Hay muchísimas que me enamoran, concretamente tres me han puesto hasta los ojos llorosos. Eres una pedazo de artista.</blockquote>
+                    <figcaption><strong>Ana, mami de José</strong>Sesión Pre-comunión · Marzo 2026</figcaption>
+                </figure>
+            </div>
+            <div class="home-reviews-grid">
+                <figure>
+                    <blockquote>Pensaba que no había salido nada bueno, porque la preparación fue un poco locura, pero hay alguna muuuuy bonita. Las del cóctel son espectaculares, y las de la iglesia igual.</blockquote>
+                    <figcaption><strong>Amanda y Marc</strong>Sesión Boda · Septiembre 2024</figcaption>
+                </figure>
+                <figure>
+                    <blockquote>Ya hemos podido ver las fotos y están increíbles, muchísimas gracias.</blockquote>
+                    <figcaption><strong>Alicia y Fernando</strong>Sesión Boda · Marzo 2025</figcaption>
+                </figure>
+                <figure>
+                    <blockquote>Ay Paula, te voy a mandar una foto... ¿Aprecias mi piel? Se me ha puesto la piel de gallina. Para mí las fotos de Greta eran muy importantes, y me ha emocionado mucho ver la primera selección de fotos que nos has enviado. Yo sabía, cuando vi las fotos de Laura, que tenías que hacer las fotos en nuestra familia. Transmites, estas fotos hablan.</blockquote>
+                    <figcaption><strong>Cristina y Jesús, papis de Greta</strong>Sesión Comunión · Mayo 2025</figcaption>
+                </figure>
+            </div>
+            <div class="home-reviews-grid">
+                <figure>
+                    <blockquote>Lo que he visto hasta el momento es precioso, me encantan las fotos en las que salimos desprevenidos. Es increíble.</blockquote>
+                    <figcaption><strong>Nuria y Dani</strong>Sesión Boda · Mayo 2022</figcaption>
+                </figure>
+                <figure>
+                    <blockquote>Qué fotos más bonitas, muchas gracias.</blockquote>
+                    <figcaption><strong>Zahara, mami de Layla</strong>Sesión Pre-comunión y Sesión Comunión · Abril 2024</figcaption>
+                </figure>
+                <figure>
+                    <blockquote>Estoy hasta nerviosa. Muchas gracias, Paula, tanto a nivel personal como profesional. Las fotos son preciosas.</blockquote>
+                    <figcaption><strong>Rian, mami de Laura</strong>Sesión Pre-comunión y Sesión Comunión · Mayo 2024</figcaption>
+                </figure>
+            </div>
+        </div>
+        <div class="review-controls" hidden>
+            <button type="button" aria-label="Tres opiniones anteriores">←</button>
+            <span>1 / 3</span>
+            <button type="button" aria-label="Tres opiniones siguientes">→</button>
+            <button type="button" class="review-toggle">Pausar</button>
+        </div>
+        <script src="assets/js/home-reviews.js" defer></script>
+    </section>
+
+    <!-- Novedades -->
     <section class="news home-section" id="news">
         <div class="container">
             <header class="home-section-heading">
@@ -195,40 +345,12 @@ Línea 190: Scripts
         </div>
     </section>
 
-    <!-- Servicios destacados -->
-    <section class="home-services home-section" aria-labelledby="home-services-title">
-        <div class="home-services-inner">
-            <div class="home-services-heading home-section-heading">
-                <h2 id="home-services-title">¿Qué <span>historia</span> quieres <span>contar</span>?</h2>
-                <p class="home-section-intro">Desde una sesión personal hasta un evento lleno de movimiento: elegimos el formato que mejor encaje con tu idea.</p>
-            </div>
-
-            <div class="home-services-grid">
-                <a class="home-service-card" href="/servicios/#sesiones">
-                    <img src="media/previews-mobile/img/2023-04-09-Festibuuur-Domingo-de-Resurrección,-Valencia-9-de-abril-de-2023/IMG_3709.webp" alt="Sesión fotográfica en exterior" loading="lazy">
-                    <span class="home-service-card-overlay" aria-hidden="true"></span>
-                    <span class="home-service-card-content">
-                        <span class="home-service-card-label">Retratos y recuerdos</span>
-                        <strong>Sesiones</strong>
-                        <span>Una experiencia pensada alrededor de ti.</span>
-                    </span>
-                </a>
-
-                <a class="home-service-card" href="/servicios/#shop">
-                    <img src="media/img/tienda/foto-tienda.webp" alt="Productos fotográficos de la tienda Belenbuuur" loading="lazy">
-                    <span class="home-service-card-overlay" aria-hidden="true"></span>
-                    <span class="home-service-card-content">
-                        <span class="home-service-card-label">Fotografía para llevar</span>
-                        <strong>Tienda</strong>
-                        <span>Detalles y piezas creadas con mis imágenes.</span>
-                    </span>
-                </a>
-            </div>
-
-            <div class="home-services-actions">
-                <a class="home-services-action home-services-action--primary" href="/servicios/">Ver todos los servicios</a>
-                <a class="home-services-action home-services-action--secondary" href="/contacto/">Escríbeme</a>
-            </div>
+    <section class="home-contact" aria-labelledby="home-contact-title">
+        <h2 id="home-contact-title">¿Hacemos fotos?</h2>
+        <p>Cuéntame qué tienes en mente, dónde y para cuándo. Si aún no tienes fecha, también podemos hablarlo.</p>
+        <div class="home-services-actions">
+            <a class="home-services-action home-services-action--primary" href="/contacto/">Escríbeme</a>
+            <a class="home-services-action home-services-action--secondary" href="/servicios/#disponibilidad">Ver calendario</a>
         </div>
     </section>
 

@@ -1,0 +1,259 @@
+.home-page .hero {
+    isolation: isolate;
+    z-index: 2;
+    background: #302129;
+    min-height: max(100svh, 460px);
+}
+
+.hero-intro {
+    width: min(92%, 920px);
+    display: grid;
+    justify-items: center;
+    gap: clamp(10px, 2vh, 20px);
+    padding-bottom: 4vh;
+    text-shadow: 0 2px 10px #16091299;
+}
+
+/* La marca ocupa la franja central del PNG transparente. */
+.hero-wordmark {
+    position: relative;
+    width: min(90%, 62vh, 560px);
+    aspect-ratio: 3.2;
+    overflow: hidden;
+}
+
+.hero-wordmark .hero-logo {
+    position: absolute;
+    width: 174%;
+    max-width: none;
+    height: auto;
+    left: -36.4%;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0;
+}
+
+.hero .hero-intro h1 {
+    font: 700 clamp(1.45rem, 3vw, 2.85rem)/1.14 var(--font-display);
+    color: white;
+    max-width: 29ch;
+    margin: 0;
+    text-wrap: balance;
+    animation: none;
+}
+
+.hero-intro p, .home-contact p {
+    font-size: clamp(1rem, 1.3vw, 1.25rem);
+    line-height: 1.5;
+    text-wrap: balance;
+    margin: 0;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 10px;
+    text-shadow: none;
+}
+
+.hero-actions a {
+    color: white;
+    background: #21121c66;
+    border-color: white;
+}
+
+.hero-actions a:first-child, .hero-actions a:hover {
+    background: #fff7f5;
+    color: #792052;
+}
+
+.hero-actions a:first-child:hover {
+    background: #ffd2dc;
+}
+
+.index-card-content h3 {
+    margin: 0;
+    font: 700 clamp(1.25rem, 1.55vw, 2rem)/1.15 var(--font-display);
+    color: #92205a;
+}
+
+.brand-subject {
+    font-size: .95rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #432d36;
+}
+
+.home-page > .home-section {
+    height: auto;
+    min-height: 100svh;
+}
+
+.home-section .home-services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 16px;
+}
+
+@media (min-width: 1024px) {
+    .home-section .home-services-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.home-section .home-service-card { min-height: clamp(245px, 31svh, 380px); }
+.home-section .home-service-card-content { padding: clamp(16px, 1.6vw, 26px); }
+.home-section .home-service-card strong { font-size: clamp(1.65rem, 2.2vw, 2.6rem); }
+.home-section .home-service-card-content > span:last-child { font-size: 1rem; }
+
+.home-page > .home-reviews {
+    height: auto;
+    background: #f6e7e7;
+    padding: clamp(48px, 6vw, 96px) 5%;
+}
+
+.home-reviews h2 {
+    color: #792052;
+    font: 700 clamp(1.7rem, 3vw, 3rem)/1.15 var(--font-display);
+    text-align: center;
+    text-wrap: balance;
+    margin: 0 0 clamp(28px, 4vw, 60px);
+}
+
+@media (min-width: 768px) {
+    .hero-intro {
+        align-self: stretch;
+        grid-template-rows: 1fr repeat(3, auto);
+        gap: clamp(8px, 1.5vh, 15px);
+        padding-bottom: max(86px, 12dvh);
+    }
+    .hero-wordmark {
+        --logo-width: min(52vw, 48vh, 430px);
+        width: var(--logo-width);
+        align-self: start;
+        /* Centrar la marca sin invadir el titular en pantallas bajas. */
+        top: max(0px, min(50dvh - var(--logo-width) / 6.4,
+                          100% - var(--logo-width) / 3.2 - 5dvh));
+    }
+    .hero .hero-intro h1 { font-size: clamp(1.25rem, 2.35vw, 2.25rem); }
+    .hero-intro p { font-size: clamp(.95rem, 1.1vw, 1.1rem); }
+    .hero-actions { margin-top: 6px; gap: 10px; }
+    .hero-actions a {
+        min-height: 44px;
+        padding: 8px 18px;
+        font-size: .95rem;
+    }
+}
+
+.review-groups {
+    display: grid;
+    gap: 32px;
+}
+
+.review-groups .home-reviews-grid { width: 100%; }
+
+.review-groups [aria-hidden] {
+    grid-area: 1 / 1;
+    margin-block: 0;
+    transition: opacity .45s ease .45s, visibility 0s .45s;
+}
+
+.review-groups [aria-hidden="true"] {
+    opacity: 0;
+    visibility: hidden;
+    transition-delay: 0s, .45s;
+}
+
+.review-controls:not([hidden]) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 24px;
+    color: #792052;
+}
+
+.review-controls button {
+    border: 1px solid #99336666;
+    border-radius: 24px;
+    color: inherit;
+    background: transparent;
+    font: inherit;
+    min-width: 44px;
+    min-height: 44px;
+    cursor: pointer;
+}
+
+.review-controls button:hover { background: white; }
+.review-controls .review-toggle { min-width: 106px; }
+
+@media (prefers-reduced-motion: reduce) {
+    .review-groups [aria-hidden] { transition: none; }
+}
+
+.home-reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 1440px;
+    margin: auto;
+}
+
+.home-reviews figure {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding-inline: clamp(20px, 3vw, 50px);
+    gap: 24px;
+}
+
+.home-reviews figure + figure { border-left: 1px solid #99336640; }
+.home-reviews blockquote {
+    margin: 0;
+    font: 400 clamp(1.08rem, 1.4vw, 1.4rem)/1.5 var(--font-display);
+    color: #422533;
+}
+
+.home-reviews figcaption {
+    margin-top: auto;
+    color: #644f58;
+    font-size: .9rem;
+}
+
+.home-reviews strong {
+    display: block;
+    color: #792052;
+    font-size: 1rem;
+}
+
+@media (max-width: 900px) {
+    .home-reviews-grid { grid-template-columns: 1fr; max-width: 36rem; }
+    .home-reviews figure { padding: 24px 0; gap: 12px; }
+    .home-reviews figure + figure { border-left: 0; border-top: 1px solid #99336640; }
+    .home-reviews h2 { margin-bottom: 4px; }
+}
+
+.home-page > .home-contact {
+    height: auto;
+    text-align: center;
+    background: #f6e7e7;
+    padding: clamp(56px, 8vw, 120px) 5%;
+}
+
+.home-contact h2 {
+    font: 700 clamp(2rem, 4vw, 4rem)/1.1 var(--font-display);
+    color: #92205a;
+    margin: 0 0 16px;
+}
+
+.home-contact p {
+    max-width: 56ch;
+    margin-inline: auto;
+}
+
+.home-contact .home-services-actions { margin-top: 26px; }
+
+@media (max-width: 767px) {
+    .home-page > .home-section { min-height: 0; }
+    .hero-actions { flex-direction: column; }
+    .hero-intro { padding-block: 60px; }
+    .home-page .hero { height: auto; }
+}
