@@ -13,6 +13,321 @@
 // Este archivo es compartido entre galeria.html e index.html
 const rawAlbums = [
     {
+        "folder": "2026-12-19-Belenbruuum-Winter-Endurance-Jarama-2026-19-de-diciembre-de-2026",
+        "title": "Winter Endurance Jarama 2026 19 de diciembre de 2026",
+        "files": [
+            "IMG_7094.jpg",
+            "IMG_7137.jpg",
+            "IMG_7148.jpg",
+            "IMG_7194.jpg",
+            "IMG_7220.jpg",
+            "IMG_7311.jpg",
+            "IMG_7320.jpg",
+            "IMG_7583.jpg",
+            "IMG_7634.jpg",
+            "IMG_7719.jpg",
+            "IMG_7788.jpg",
+            "IMG_7800.jpg",
+            "IMG_7870.jpg",
+            "IMG_7940.jpg",
+            "IMG_7947.jpg",
+            "IMG_7970.jpg",
+            "IMG_7990.jpg",
+            "IMG_7998.jpg",
+            "IMG_8068.jpg",
+            "IMG_8155.jpg",
+            "IMG_8156.jpg",
+            "IMG_8175.jpg",
+            "IMG_8197.jpg",
+            "IMG_8205.jpg",
+            "IMG_8219.jpg"
+        ]
+    },
+    {
+        "folder": "2026-11-15-Festibuuur-Exaltación-Aitana-FM2027-15-de-noviembre-de-2026",
+        "title": "Exaltación Aitana FM2027 15 de noviembre de 2026",
+        "files": [
+            "IMG_5278.jpg",
+            "IMG_5280.jpg",
+            "IMG_5283.jpg",
+            "IMG_5294.jpg",
+            "IMG_5295.jpg",
+            "IMG_5322.jpg",
+            "IMG_5357.jpg",
+            "IMG_5376.jpg",
+            "IMG_5388.jpg",
+            "IMG_5395.jpg",
+            "IMG_5400.jpg",
+            "IMG_5403.jpg",
+            "IMG_5411.jpg",
+            "IMG_5452.jpg",
+            "IMG_5466-2.jpg",
+            "IMG_5564.jpg",
+            "IMG_5587.jpg",
+            "IMG_5626.jpg",
+            "IMG_5641.jpg",
+            "IMG_5650-2.jpg",
+            "IMG_5720-2.jpg",
+            "IMG_5785.jpg",
+            "IMG_5820.jpg",
+            "IMG_5870.jpg",
+            "IMG_5927.jpg",
+            "IMG_6098.jpg",
+            "IMG_6221-2.jpg",
+            "IMG_6284.jpg",
+            "IMG_6333.jpg",
+            "IMG_6343-2.jpg",
+            "IMG_6397.jpg",
+            "IMG_6442.jpg",
+            "IMG_6676.jpg",
+            "IMG_6789.jpg",
+            "IMG_6830.jpg",
+            "IMG_6865.jpg"
+        ]
+    },
+    {
+        "folder": "2026-11-14-Belenpuuur-Gatets-del-Cabanyal-14-de-noviembre-de-2026",
+        "title": "Gatets del Cabanyal 14 de noviembre de 2026",
+        "files": [
+            "_MG_5252.jpg",
+            "_MG_5264.jpg",
+            "_MG_5270.jpg",
+            "_MG_5276.jpg"
+        ]
+    },
+    {
+        "folder": "2026-10-17-Festibuuur-Proclamación-Aitana-FM2027-17-de-octubre-de-2026",
+        "title": "Proclamación Aitana FM2027 17 de octubre de 2026",
+        "files": [
+            "IMG_2251.jpg",
+            "IMG_2298-2.jpg",
+            "IMG_2345.jpg",
+            "IMG_2379.jpg",
+            "IMG_2417.jpg",
+            "IMG_2425.jpg",
+            "IMG_2535.jpg"
+        ]
+    },
+    {
+        "folder": "2026-09-06-Festibuuur-Concurso-de-peñas.-Los-Abollaos-06-de-septiembre-de-2026",
+        "title": "Concurso de peñas. Los Abollaos 06 de septiembre de 2026",
+        "files": [
+            "IMG_1007.jpg",
+            "IMG_1050.jpg",
+            "IMG_1077.jpg",
+            "IMG_1089.jpg",
+            "IMG_1105.jpg",
+            "IMG_1147.jpg"
+        ]
+    },
+    {
+        "folder": "2026-09-05-Sesiones-de-verano.-Paula-y-Álvaro-05-de-septiembre-de-2026",
+        "title": "Sesiones de verano. Paula y Álvaro 05 de septiembre de 2026",
+        "files": [
+            "IMG_0883.jpg",
+            "IMG_0891.jpg",
+            "IMG_0895.jpg",
+            "IMG_0900.jpg",
+            "IMG_0908.jpg",
+            "IMG_0931.jpg",
+            "IMG_0938.jpg",
+            "IMG_0949.jpg",
+            "IMG_0964-2.jpg",
+            "IMG_0965.jpg",
+            "IMG_0967.jpg"
+        ]
+    },
+    {
+        "folder": "2026-06-25-Belenpuuur-Rosita-en-adopción-25-de-junio-de-2026",
+        "title": "Rosita en adopción 25 de junio de 2026",
+        "files": [
+            "IMG_0689.jpg",
+            "IMG_0696.jpg",
+            "IMG_0747.jpg",
+            "IMG_0757.jpg",
+            "IMG_0777.jpg"
+        ]
+    },
+    {
+        "folder": "2026-04-03-Arquibuuur-Belenpuuur-Irún-02-a-05-de-abril-de-2025",
+        "title": "Irún 02 a 05 de abril de 2025",
+        "files": [
+            "IMG_0055.jpg",
+            "IMG_0069.jpg",
+            "IMG_0070.jpg",
+            "IMG_0086.jpg",
+            "IMG_0107.jpg",
+            "IMG_0116.jpg",
+            "IMG_0138.jpg",
+            "IMG_9917.jpg",
+            "IMG_9920.jpg",
+            "IMG_9931.jpg"
+        ]
+    },
+    {
+        "folder": "2026-03-20-Chinchinbuuur-Pre-comunión-José-20-de-marzo-de-2026",
+        "title": "Pre comunión José 20 de marzo de 2026",
+        "files": [
+            "IMG_9246.jpg",
+            "IMG_9357.jpg",
+            "IMG_9395-2.jpg",
+            "IMG_9462.jpg",
+            "IMG_9472.jpg",
+            "IMG_9581.jpg",
+            "IMG_9699.jpg",
+            "IMG_9763.jpg",
+            "IMG_9790.jpg",
+            "IMG_9831.jpg"
+        ]
+    },
+    {
+        "folder": "2026-03-15-Festibuuur-Fallas-2026-15-a-19-de-marzo-de-2026",
+        "title": "Fallas 2026 15 a 19 de marzo de 2026",
+        "files": [
+            "IMG_8983.jpg",
+            "IMG_8986.jpg",
+            "IMG_8988.jpg",
+            "IMG_8996.jpg",
+            "IMG_9037.jpg",
+            "IMG_9076.jpg",
+            "IMG_9089.jpg",
+            "IMG_9213.jpg"
+        ]
+    },
+    {
+        "folder": "2026-03-11-Belenpuuur-Rosita-en-adopción-11-de-marzo-de-2026",
+        "title": "Rosita en adopción 11 de marzo de 2026",
+        "files": [
+            "IMG_8686.jpg",
+            "IMG_8696.jpg",
+            "IMG_8746.jpg",
+            "IMG_8749.jpg"
+        ]
+    },
+    {
+        "folder": "2026-03-07-Belenbruuum-Drift-Spain-Round-1-Clasificación-07-de-marzo-de-2026",
+        "title": "Drift Spain Round 1 Clasificación 07 de marzo de 2026",
+        "files": [
+            "IMG_6698.jpg",
+            "IMG_6736.jpg",
+            "IMG_6787.jpg",
+            "IMG_6939.jpg",
+            "IMG_7151.jpg",
+            "IMG_7338.jpg",
+            "IMG_7390.jpg",
+            "IMG_7409.jpg",
+            "IMG_7446.jpg",
+            "IMG_7502.jpg",
+            "IMG_7574.jpg",
+            "IMG_7790.jpg",
+            "IMG_7844.jpg",
+            "IMG_7855.jpg",
+            "IMG_7918.jpg",
+            "IMG_7924.jpg",
+            "IMG_7940.jpg",
+            "IMG_7960.jpg",
+            "IMG_7968.jpg",
+            "IMG_8108.jpg",
+            "IMG_8141.jpg",
+            "IMG_8153.jpg",
+            "IMG_8194.jpg",
+            "IMG_8245.jpg",
+            "IMG_8306.jpg",
+            "IMG_8310.jpg",
+            "IMG_8351.jpg",
+            "IMG_8449.jpg"
+        ]
+    },
+    {
+        "folder": "2025-12-20-Belenbruuum-Winter-Endurance-Jarama-2025-20-de-diciembre-de-2025",
+        "title": "Winter Endurance Jarama 2025 20 de diciembre de 2025",
+        "files": [
+            "IMG_0696.jpg",
+            "IMG_0713.jpg",
+            "IMG_0715.jpg",
+            "IMG_0865.jpg",
+            "IMG_0979.jpg",
+            "IMG_0997.jpg",
+            "IMG_1003.jpg",
+            "IMG_1030.jpg",
+            "IMG_1034.jpg",
+            "IMG_1108.jpg",
+            "IMG_1147.jpg",
+            "IMG_1177.jpg",
+            "IMG_1179.jpg",
+            "IMG_1199.jpg",
+            "IMG_1201.jpg",
+            "IMG_1211.jpg",
+            "IMG_1248.jpg",
+            "IMG_1253.jpg",
+            "IMG_1830.jpg",
+            "IMG_1864.jpg",
+            "IMG_1955.jpg",
+            "IMG_2022.jpg",
+            "IMG_2036.jpg",
+            "IMG_2049.jpg",
+            "IMG_2063.jpg",
+            "IMG_2072.jpg"
+        ]
+    },
+    {
+        "folder": "2025-11-22-Belenpuuur-Asociación-Vida-Gatuna-22-de-noviembre-de-2025",
+        "title": "Asociación Vida Gatuna 22 de noviembre de 2025",
+        "files": [
+            "IMG_0209.jpg",
+            "IMG_0215.jpg",
+            "IMG_0224.jpg",
+            "IMG_0230.jpg",
+            "IMG_0237.jpg",
+            "IMG_0249.jpg",
+            "IMG_0277.jpg",
+            "IMG_0286.jpg",
+            "IMG_0308.jpg",
+            "IMG_0310.jpg",
+            "IMG_0356.jpg",
+            "IMG_0376.jpg",
+            "IMG_0393.jpg",
+            "IMG_0431.jpg",
+            "IMG_0435.jpg"
+        ]
+    },
+    {
+        "folder": "2025-11-10-Belenpuuur-Michitos-10-de-noviembre-de-2025",
+        "title": "Michitos 10 de noviembre de 2025",
+        "files": [
+            "IMG_0137.jpg",
+            "IMG_0169.jpg",
+            "IMG_0189.jpg",
+            "IMG_0195.jpg"
+        ]
+    },
+    {
+        "folder": "2025-10-22-Arquibuuur-OpenHouse-Valencia.-Drassanes-22-de-octubre-de-2025",
+        "title": "OpenHouse Valencia. Drassanes 22 de octubre de 2025",
+        "files": [
+            "_MG_5076-2.jpg",
+            "_MG_5077.jpg",
+            "_MG_5080.jpg",
+            "_MG_5083.jpg",
+            "_MG_5084-2.jpg",
+            "_MG_5087.jpg"
+        ]
+    },
+    {
+        "folder": "2025-10-22-Arquibuuur-OpenHouse-Valencia.-Centro-cultural-Reina-121-22-de-octubre-de-2025",
+        "title": "OpenHouse Valencia. Centro cultural Reina 121 22 de octubre de 2025",
+        "files": [
+            "_MG_5089.jpg",
+            "_MG_5090.jpg",
+            "_MG_5094.jpg",
+            "_MG_5098.jpg",
+            "_MG_5099.jpg",
+            "_MG_5102.jpg",
+            "_MG_5105.jpg",
+            "_MG_5107.jpg"
+        ]
+    },
+    {
         "folder": "2025-10-19-Belenbruuum-Ironman-70.3-Porec-19-de-octubre-de-2025",
         "title": "Ironman 70.3 Porec 19 de octubre de 2025",
         "files": [
